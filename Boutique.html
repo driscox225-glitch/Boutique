@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechShop </title>
+  <!-- Lien vers le fichier CSS -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  
+  <header class="header">
+    <div class="logo">TechShop</div>
+
+    
+    <nav class="nav">
+      <ul class="nav-list">
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#produits">Produits</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    
+    <button class="menu-toggle" aria-label="Ouvrir le menu">☰</button>
+  </header>
+
+  <!-- ACCUEIL -->
+  <section id="accueil" class="hero">
+    <h1>Bienvenue chez TechShop</h1>
+    <p>Découvrez les meilleurs gadgets tech au meilleur prix .</p>
+    <a href="#produits" class="btn-primary">Voir nos produits</a>
+  </section>
+
+  <!--PRODUITS -->
+  <section id="produits" class="products">
+    <h2>Nos produits</h2>
+
+    <div class="product-grid">
+
+     
+      <article class="product-card">
+        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400"
+             alt="Montre connectée">
+        <h3>Montre connectée</h3>
+        <p>Suivi de la santé, notifications et autonomie longue durée.</p>
+        <p class="price">45 000 FCFA</p>
+        <button class="btn-buy">Acheter maintenant</button>
+      </article>
+
+      
+      <article class="product-card">
+        <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400"
+             alt="Téléphone">
+        <h3>Téléphone</h3>
+        <p>Écran AMOLED, 128 Go de stockage et appareil photo 64 MP.</p>
+        <p class="price">185 000 FCFA</p>
+        <button class="btn-buy">Acheter maintenant</button>
+      </article>
+
+      
+      <article class="product-card">
+        <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=400"
+             alt="Ordinateur portable">
+        <h3>Ordinateur portable</h3>
+        <p>Processeur rapide, 16 Go de RAM et SSD 512 Go.</p>
+        <p class="price">450 000 FCFA</p>
+        <button class="btn-buy">Acheter maintenant</button>
+      </article>
+
+      
+      <article class="product-card">
+        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400"
+             alt="Casque Pro">
+        <h3>Casque Pro</h3>
+        <p>Réduction de bruit active et son haute fidélité.</p>
+        <p class="price">75 000 FCFA</p>
+        <button class="btn-buy">Acheter maintenant</button>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- FOOTER/ CONTACT -->
+  <footer id="contact" class="footer">
+    <p>&copy; 2026 TechShop. Tous droits réservés.</p>
+    <p>Contact : contact@techshop.com | +225 05 76 19 69 38</p>
+  </footer>
+
+  <!-- Script pour le menu mobile -->
+  <script>
+    const toggle = document.querySelector('.menu-toggle');
+    const nav = document.querySelector('.nav');
+    toggle.addEventListener('click', () => {
+      nav.classList.toggle('open');
+    });
+  </script>
+
+</body>
+</html>
